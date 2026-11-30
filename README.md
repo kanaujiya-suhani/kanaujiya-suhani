@@ -1,5 +1,13 @@
 # 💫 About Me:
-Hi, I’m Suhani Kanaujiya, a passionate Full Stack Developer and a MCA student at Mumbai University. I enjoy building modern, user-friendly web applications and turning ideas into real digital solutions. I have experience working with technologies like HTML, CSS, JavaScript, React, Node.js, and databases such as MongoDB/MySQL. Currently, I’m working as a Full Stack Developer Intern at Future Interns where I’m improving my development skills and gaining real-world project experience. I’m always curious to learn new technologies, solve challenging problems, and continuously grow as a developer. My goal is to build impactful software that makes a difference and to keep evolving in the ever-changing world of technology.
+Hi, I’m Suhani Kanaujiya, an MCA student at Mumbai University with a passion for software development and technology.
+
+I enjoy building modern, user-friendly web applications and turning ideas into practical digital solutions. I have knowledge of HTML, CSS, JavaScript, React, Node.js, and databases like MongoDB and MySQL.
+
+I’m currently working as a Full Stack Developer Intern at Future Interns, where I’m enhancing my development skills and gaining hands-on experience through real-world projects.
+
+I’m always eager to learn new technologies, solve problems, and explore new opportunities to grow as a developer.
+
+My goal is to build meaningful and impactful software while continuously improving my skills in the ever-evolving world of technology.
 
 
 ## 🌐 Socials:
@@ -12,13 +20,6 @@ Hi, I’m Suhani Kanaujiya, a passionate Full Stack Developer and a MCA student 
 ![](https://nirzak-streak-stats.vercel.app/?user=kanaujiya-suhani&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=kanaujiya-suhani&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=kanaujiya-suhani&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=kanaujiya-suhani&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
----
-[![](https://visitcount.itsvg.in/api?id=kanaujiya-suhani&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
